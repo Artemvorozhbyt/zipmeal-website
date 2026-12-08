@@ -12,7 +12,7 @@ import { useFavorites } from "../context/FavoritesContext";
 import { ItemCustomizationModal } from "../components/ItemCustomizationModal";
 import { toast } from "sonner";
 import { motion } from "motion/react";
-import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { ImageWithFallback } from "../components/ImageWithFallBack";
 import { formatPrice } from "../lib/formatPrice";
 
 interface Review {

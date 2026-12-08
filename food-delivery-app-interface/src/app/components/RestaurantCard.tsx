@@ -4,7 +4,7 @@ import { motion } from "motion/react";
 import { Restaurant } from "../data/mockData";
 import { useFavorites } from "../context/FavoritesContext";
 import { formatPrice } from "../lib/formatPrice";
-import { ImageWithFallback } from "./figma/ImageWithFallback";
+import { ImageWithFallback } from "./ImageWithFallBack";
 import { Badge } from "./ui/badge";
 import { Button } from "./ui/button";
 import { Card, CardContent } from "./ui/card";

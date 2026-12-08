@@ -27,7 +27,7 @@ import {
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { toast } from "sonner";
 import { AddressModal } from "../components/AddressModal";
-import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { ImageWithFallback } from "../components/ImageWithFallBack";
 import { RestaurantCard } from "../components/RestaurantCard";
 import { Button } from "../components/ui/button";
 import { useAddress } from "../context/AddressContext";

@@ -15,7 +15,7 @@ import { AddressModal } from "../components/AddressModal";
 import { toast } from "sonner";
 import confetti from "canvas-confetti";
 import { motion, AnimatePresence } from "motion/react";
-import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { ImageWithFallback } from "../components/ImageWithFallBack";
 import { formatPrice } from "../lib/formatPrice";
 
 type CheckoutStep = 'cart' | 'address' | 'payment' | 'review';

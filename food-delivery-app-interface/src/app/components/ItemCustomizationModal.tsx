@@ -14,7 +14,7 @@ import { Checkbox } from "./ui/checkbox";
 import { RadioGroup, RadioGroupItem } from "./ui/radio-group";
 import { Textarea } from "./ui/textarea";
 import { MenuItem } from "../data/mockData";
-import { ImageWithFallback } from "./figma/ImageWithFallback";
+import { ImageWithFallback } from "./ImageWithFallBack";
 import { formatPrice } from "../lib/formatPrice";
 
 interface ItemCustomizationModalProps {
